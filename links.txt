@@ -1,0 +1,17 @@
+tamanho estimado da placa: 171x204
+
+https://sites.google.com/site/ccemc1000/hardware
+
+https://www.facebook.com/groups/mc1000/?locale=pt_BR
+
+https://datassette.org/manuais/br-brasil-hardware-mc-4000-mc-4000-pro-mc-4000-e-cce-manuais/cce-esquemas-eletricos-linha-completa-de-informatica
+
+
+caracteres semi graficos - teoria
+http://ensjo.blogspot.com/2012/08/ideia-de-mod-para-mc-1000-blocos.html
+
+saida av, caracteres semi graficos - pratica
+https://www.victortrucco.com/Diversos/MC1000/MC1000
+
+saida YPbPr
+https://stardot.org.uk/forums/viewtopic.php?t=21152
