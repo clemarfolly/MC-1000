@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CCE_MC-1000")(type "KiCad")(uri "${KIPRJMOD}/CCE_MC-1000.pretty")(options "")(descr ""))
+)

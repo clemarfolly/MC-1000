@@ -1,0 +1,42 @@
+(footprint "X_0P"
+  (version 20241229)
+  (generator "sprint_converter")
+  (layer "F.Cu")
+  (uuid 3ee56ca1-78d3-4142-9d9c-c76d44ed2b16)
+  (property "Reference" "REF**" (at -1.52 -3.9 0) (layer "F.SilkS") (hide no) (uuid 48f2ec0f-2c09-4a00-a580-7de67e227fbf) (effects (font (size 1.3 1.3) (thickness 0.15))))
+  (property "Value" "X_0P" (at -1.52 -1.95 0) (layer "F.SilkS") (hide yes) (uuid 24636666-d64e-4cdd-89b7-245b16a6195d) (effects (font (size 1.3 1.3) (thickness 0.15))))
+  (property "Footprint" "" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid 7cee9520-1f05-4699-9c26-c54b3be78e48) (effects (font (size 1 1) (thickness 0.15))))
+  (attr smd)
+    (fp_poly
+      (pts
+        (xy 0.25 -0.02)
+        (xy -1.52 -1.3)
+        (xy -1.52 1.3)
+      )
+      (layer B.Cu) (stroke (width 0.0) (type solid)) (fill yes) (uuid 79a486d5-e5fc-4284-b7b1-6c5d9aed6f5e)
+    )
+    (fp_poly
+      (pts
+        (xy 0.25 -0.02)
+        (xy -1.52 -1.3)
+        (xy -1.52 1.3)
+      )
+      (layer B.Mask) (stroke (width 0.0) (type solid)) (fill yes) (uuid 2158fbd7-61f4-4869-aca4-90f81ab3818a)
+    )
+    (fp_poly
+      (pts
+        (xy -0.25 -0.02)
+        (xy 1.52 -1.3)
+        (xy 1.52 1.3)
+      )
+      (layer B.Cu) (stroke (width 0.0) (type solid)) (fill yes) (uuid 8a64eb53-bfb0-4b50-9ca0-ca9f9753896d)
+    )
+    (fp_poly
+      (pts
+        (xy -0.25 -0.02)
+        (xy 1.52 -1.3)
+        (xy 1.52 1.3)
+      )
+      (layer B.Mask) (stroke (width 0.0) (type solid)) (fill yes) (uuid f0128448-3cb2-4c67-9c9b-6a1bed42ac33)
+    )
+)
