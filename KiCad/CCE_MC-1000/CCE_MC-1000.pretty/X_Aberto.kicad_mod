@@ -1,0 +1,103 @@
+(footprint "X_Aberto"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "X"
+		(at 1.85 -0.06 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dfa5fab4-fe11-4a66-81ad-4683f8c7f9ab")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 1.85 1.89 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6cd627b2-d511-43f2-9a0a-4d6d4af7d49e")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "feee5816-1bbf-4bbd-991c-3855ba5628b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcd91ccb-c100-46bd-907f-fbadb287927b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd custom
+		(at 0 0.762)
+		(size 1.090196 1.090196)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.2 -0.602) (xy -1.18 -0.392) (xy -1.13 -0.192) (xy -1.04 -0.002) (xy -0.92 0.168) (xy -0.77 0.318)
+					(xy -0.6 0.438) (xy -0.41 0.528) (xy -0.21 0.578) (xy 0 0.598) (xy 0.21 0.578) (xy 0.41 0.528)
+					(xy 0.6 0.438) (xy 0.77 0.318) (xy 0.92 0.168) (xy 1.04 -0.002) (xy 1.13 -0.192) (xy 1.18 -0.392)
+					(xy 1.2 -0.602)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b21ecd9e-d1b9-462d-9f02-cba197843e22")
+	)
+	(pad "2" smd custom
+		(at 0.020802 -0.661628)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 1.179198 0.501628) (xy 1.159198 0.291628) (xy 1.109198 0.091628) (xy 1.019198 -0.098372) (xy 0.899198 -0.268372)
+					(xy 0.749198 -0.418372) (xy 0.579198 -0.538372) (xy 0.389198 -0.628372) (xy 0.189198 -0.678372)
+					(xy -0.020802 -0.698372) (xy -0.230802 -0.678372) (xy -0.430802 -0.628372) (xy -0.620802 -0.538372)
+					(xy -0.790802 -0.418372) (xy -0.940802 -0.268372) (xy -1.060802 -0.098372) (xy -1.150802 0.091628)
+					(xy -1.200802 0.291628) (xy -1.220802 0.501628)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b20b28f0-cc51-479e-930c-c366b03da736")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,125 @@
+(footprint "X_Fechado_2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, bridged with 1 copper strip")
+	(tags "net tie solder jumper bridged")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cb62c661-4cb1-450d-ae7f-b40d3141b097")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "X_Fechado_2"
+		(at 0 1.9 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed51e603-1292-4ecf-9325-0e6a88453939")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dca135f6-361c-47e1-b824-bbd222a2d929")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f35c2dc-a3a0-4180-900d-1325ecbc2672")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(zone_connect 1)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(net_tie_pad_groups "1, 2")
+	(fp_poly
+		(pts
+			(xy -1.53 -0.3) (xy 1.51 -0.3) (xy 1.51 0.3) (xy -1.53 0.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "93bddac1-e08c-4800-8bc1-d9132c40a391")
+	)
+	(fp_poly
+		(pts
+			(xy -1.535162 -1.317266) (xy -0.17 -0.3) (xy 0.16 -0.3) (xy 1.526102 -1.317266) (xy 1.526102 1.285409)
+			(xy 0.17 0.3) (xy -0.18 0.3) (xy -1.535162 1.285409)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "3a0c6379-7fcd-4747-bd57-83fbc1a9dff1")
+	)
+	(pad "1" smd custom
+		(at -1.037543 0.01)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 1.271463 -0.01) (xy -0.497619 1.275409) (xy -0.497619 -1.327266)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "7bde39d5-3d2b-4d56-94f4-f830457c8c94")
+	)
+	(pad "2" smd custom
+		(at 1.026116 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.499986 1.285409) (xy -1.269091 0) (xy 0.499986 -1.317266)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "c43e32f1-42d7-4e8c-91bd-cbb14777c064")
+	)
+	(embedded_fonts no)
+)
