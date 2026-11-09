@@ -4,6 +4,15 @@
 	(generator_version "9.0")
 	(uuid "3ecfb8df-517e-4908-ab87-341656ac2c32")
 	(paper "A2")
+	(title_block
+		(title "CCE MC-1000")
+		(date "2026-11-08")
+		(rev "1")
+		(company "Clemar Folly Jr. - https://x.com/clemarfolly - https://facebook.com/clemarjr")
+		(comment 1 "Recriado Por")
+		(comment 2 "https://github.com/clemarfolly/mc-1000")
+		(comment 3 "Disponível em")
+	)
 	(lib_symbols
 		(symbol "CCE_MC-1000:27C64"
 			(exclude_from_sim no)
@@ -27301,7 +27310,7 @@
 		)
 		(uuid "dd054c60-5ba3-4307-bddf-d121f811edd8")
 	)
-	(text "TODOS OS IC´S TTL SÃO DO TIPO LS"
+	(text "TODOS OS IC'S TTL SÃO DO TIPO LS"
 		(exclude_from_sim yes)
 		(at 518.795 30.353 0)
 		(effects
