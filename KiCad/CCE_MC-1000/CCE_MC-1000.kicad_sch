@@ -9490,7 +9490,7 @@
 					)
 				)
 				(pin input line
-					(at 0 -49.53 90)
+					(at -11.43 -43.18 0)
 					(length 2.54)
 					(name "~{A9}"
 						(effects
@@ -9744,7 +9744,7 @@
 				(pin bidirectional line
 					(at 11.43 -20.32 180)
 					(length 2.54)
-					(name "IOB3"
+					(name "IOB2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13437,6 +13437,268 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CCE_MC-1000:R_Network08_Split"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "RN"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Network08_Split"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_THT:R_Array_SIP9"
+				(at -2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "8 resistor network, star topology, bussed resistors, split"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R network star-topology"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R?Array?SIP*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Network08_Split_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_2_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_3_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_4_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_5_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R5.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_6_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R6.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_7_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R7.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Network08_Split_8_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R8.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -27397,10 +27659,22 @@
 		(uuid "0db50ac5-e3e7-4db0-a6fb-1a68dd767bf5")
 	)
 	(junction
+		(at 252.73 275.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "104280ae-0ad9-41fc-bc19-d02d43110855")
+	)
+	(junction
 		(at 458.47 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "111e3448-09c2-4810-8192-a8e110815a63")
+	)
+	(junction
+		(at 215.9 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1127375b-0522-42c1-8323-746184134e30")
 	)
 	(junction
 		(at 53.34 340.36)
@@ -27409,10 +27683,22 @@
 		(uuid "141d2acc-adc7-4bda-86a2-16a87c93ac55")
 	)
 	(junction
+		(at 270.51 342.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1938778b-8e6a-4af8-84bf-ec939ad12b66")
+	)
+	(junction
 		(at 478.79 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d6f2070-462c-4fbc-8513-2fa17a2a847d")
+	)
+	(junction
+		(at 215.9 341.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e4bcd88-2939-4eb5-ab91-19619c6aeea1")
 	)
 	(junction
 		(at 115.57 340.36)
@@ -27463,6 +27749,18 @@
 		(uuid "276b4c6b-f072-4571-ac46-86b7bbeb2476")
 	)
 	(junction
+		(at 246.38 350.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28d8a5a3-fcf0-410c-bdf8-efa05e924b0f")
+	)
+	(junction
+		(at 250.19 346.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a7842ed-461a-4692-a009-29324cb10658")
+	)
+	(junction
 		(at 331.47 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27481,10 +27779,22 @@
 		(uuid "2d2b02b6-1a6f-4a1f-8e64-17df0ccc426b")
 	)
 	(junction
+		(at 231.14 341.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e3bc58f-04a3-4804-9bbf-28daf88e6ddc")
+	)
+	(junction
 		(at 134.62 326.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2eea5490-b1ea-439a-91d9-fd79556ee329")
+	)
+	(junction
+		(at 254 295.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f228070-bbc1-4039-938b-b832f58e4d21")
 	)
 	(junction
 		(at 53.34 320.04)
@@ -27503,12 +27813,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33164391-d502-405a-b58a-3dab229cb202")
-	)
-	(junction
-		(at 477.52 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3489a120-9a60-4ced-a87b-43d4fa54bbaf")
 	)
 	(junction
 		(at 528.32 218.44)
@@ -27545,6 +27849,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38cd1abe-6059-41ef-99af-7c26444b75f2")
+	)
+	(junction
+		(at 238.76 349.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "398f464a-82c0-4219-9dfa-ff514087932b")
 	)
 	(junction
 		(at 292.1 180.34)
@@ -27595,12 +27905,6 @@
 		(uuid "3f119664-c3fb-4359-a0a0-1d6ed37f7ee2")
 	)
 	(junction
-		(at 477.52 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f25c479-9414-402d-b833-b6f7a90e8de1")
-	)
-	(junction
 		(at 325.12 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27631,6 +27935,12 @@
 		(uuid "4833774f-eaf4-4af8-aa80-90270dc8d67b")
 	)
 	(junction
+		(at 252.73 264.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4852f293-d6ff-4793-8a01-085dff96ef34")
+	)
+	(junction
 		(at 121.92 340.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27647,6 +27957,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4be8d535-fd8e-48cb-ae37-f32f9405bb34")
+	)
+	(junction
+		(at 242.57 353.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ccf409b-6125-4fc4-9af5-7f3909956695")
 	)
 	(junction
 		(at 237.49 245.11)
@@ -27683,6 +27999,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55a7fd7e-0b1b-407b-8753-f8579cd902f0")
+	)
+	(junction
+		(at 252.73 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55deafbd-a752-4c83-b1fb-64432b7cad51")
 	)
 	(junction
 		(at 351.79 110.49)
@@ -27781,6 +28103,12 @@
 		(uuid "62249279-0a3f-4082-873a-87cc9c0591ca")
 	)
 	(junction
+		(at 234.95 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "626c3e96-0426-4400-8bef-a9ca45c3e1e9")
+	)
+	(junction
 		(at 393.7 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27791,6 +28119,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6480554d-292a-461e-af50-ffca129c6d5d")
+	)
+	(junction
+		(at 252.73 252.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "655bb9fd-8331-41c6-a854-8fcd83958d7d")
 	)
 	(junction
 		(at 101.6 355.6)
@@ -27851,6 +28185,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6fc81fb1-e091-4ff4-963d-8f774485156b")
+	)
+	(junction
+		(at 252.73 271.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "725d37d1-18fd-4889-99e8-24ad2572965d")
 	)
 	(junction
 		(at 218.44 194.31)
@@ -27929,12 +28269,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80ee370e-7cab-4b47-993a-38f606bd6a34")
-	)
-	(junction
-		(at 436.88 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8153d224-e597-4c43-a92f-b2de0055c20c")
 	)
 	(junction
 		(at 119.38 320.04)
@@ -28021,6 +28355,12 @@
 		(uuid "910d51cc-4f91-4b69-9dc6-736517102c17")
 	)
 	(junction
+		(at 215.9 349.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "949100d8-4475-4395-8cd7-43fa14da3f31")
+	)
+	(junction
 		(at 151.13 320.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -28067,6 +28407,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f5cbc77-7e7d-4510-afe3-60f2fdb1f496")
+	)
+	(junction
+		(at 252.73 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fdc3494-d9fc-46b9-99c7-3c0d52fdb41c")
 	)
 	(junction
 		(at 384.81 232.41)
@@ -28225,6 +28571,12 @@
 		(uuid "c06c67b6-015d-4101-99a7-308822a5e323")
 	)
 	(junction
+		(at 270.51 346.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c09d6ae3-51d7-4e46-8d37-c1b86c4ced8b")
+	)
+	(junction
 		(at 165.1 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -28297,6 +28649,12 @@
 		(uuid "cce7f4b4-f30f-4136-9711-7b9385dafa80")
 	)
 	(junction
+		(at 252.73 267.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce00f9a9-508c-403f-9a5a-0d1f55c3c08d")
+	)
+	(junction
 		(at 533.4 218.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -28367,6 +28725,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de71abee-3996-4a0c-b643-6caf5e2870ad")
+	)
+	(junction
+		(at 256.54 326.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df0b255c-81a0-4318-a86c-a3750af34dd7")
 	)
 	(junction
 		(at 560.07 137.16)
@@ -28785,6 +29149,15 @@
 		(uuid "262a73fa-4d06-4128-a7c9-0b835cc1fb9f")
 	)
 	(bus_entry
+		(at 237.49 269.24)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29aabe46-9410-418d-abd9-3594b73eb931")
+	)
+	(bus_entry
 		(at 368.3 293.37)
 		(size 2.54 2.54)
 		(stroke
@@ -28819,6 +29192,33 @@
 			(type default)
 		)
 		(uuid "2fed9b0e-fec1-4816-bb82-b0754f9fdc3d")
+	)
+	(bus_entry
+		(at 237.49 276.86)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e6a71a-68e3-481c-8c26-da3d9715782a")
+	)
+	(bus_entry
+		(at 237.49 257.81)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3393fa5c-1d7a-4887-a510-ec5ed23f1d79")
+	)
+	(bus_entry
+		(at 237.49 265.43)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a7d61b-fab1-424c-ad44-b772183ef2b6")
 	)
 	(bus_entry
 		(at 44.45 251.46)
@@ -29109,6 +29509,15 @@
 		(uuid "5e4807a5-c09e-449e-ba24-63cd12876f4a")
 	)
 	(bus_entry
+		(at 237.49 254)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b1aa76-4cbe-45e4-9d7b-ed269aa99d9e")
+	)
+	(bus_entry
 		(at 34.29 284.48)
 		(size 2.54 -2.54)
 		(stroke
@@ -29334,6 +29743,15 @@
 		(uuid "7b6ca903-790b-4a72-8bd9-44adb073eb86")
 	)
 	(bus_entry
+		(at 237.49 273.05)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2bedb2-1695-4c2d-8f8f-cf60400ea857")
+	)
+	(bus_entry
 		(at 34.29 215.9)
 		(size 2.54 -2.54)
 		(stroke
@@ -29377,6 +29795,15 @@
 			(type default)
 		)
 		(uuid "8604daf5-c647-4353-830f-34b08d9fa463")
+	)
+	(bus_entry
+		(at 237.49 250.19)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860f257d-f27d-4917-86fd-8e6c5db808fb")
 	)
 	(bus_entry
 		(at 34.29 276.86)
@@ -29721,6 +30148,15 @@
 		(uuid "cbb5c305-5e4e-44db-bb3d-1e2ae875b9e4")
 	)
 	(bus_entry
+		(at 237.49 261.62)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccac0189-9ae8-481d-9f8a-6bb824f5ea3c")
+	)
+	(bus_entry
 		(at 34.29 269.24)
 		(size 2.54 -2.54)
 		(stroke
@@ -30035,6 +30471,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 256.54) (xy 252.73 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ac388f-5f26-4969-8b1e-c308e8e152ce")
+	)
+	(wire
+		(pts
 			(xy 48.26 316.23) (xy 48.26 317.5)
 		)
 		(stroke
@@ -30102,6 +30548,16 @@
 			(type default)
 		)
 		(uuid "02d79d3c-b03d-4892-843a-cd3fe42abef6")
+	)
+	(wire
+		(pts
+			(xy 255.27 293.37) (xy 254 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02e3a4dc-8787-4674-8448-b62b8486c8dc")
 	)
 	(wire
 		(pts
@@ -30485,6 +30941,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 275.59) (xy 252.73 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "097f6a0b-6ec1-49aa-9c61-80b7450a6977")
+	)
+	(wire
+		(pts
 			(xy 229.87 231.14) (xy 204.47 231.14)
 		)
 		(stroke
@@ -30522,6 +30988,16 @@
 			(type default)
 		)
 		(uuid "0aca6462-104f-4306-8289-b9e000478b51")
+	)
+	(wire
+		(pts
+			(xy 251.46 260.35) (xy 252.73 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ae47c07-4dcf-4f69-8e1b-38bf39c22788")
 	)
 	(wire
 		(pts
@@ -30592,6 +31068,16 @@
 			(type default)
 		)
 		(uuid "0b513521-af8b-4e05-a117-24d395d0adb6")
+	)
+	(wire
+		(pts
+			(xy 240.03 256.54) (xy 243.84 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b86e2d5-24cd-4159-8ab3-23404a2da462")
 	)
 	(wire
 		(pts
@@ -30712,16 +31198,6 @@
 			(type default)
 		)
 		(uuid "0e06a288-8df9-410b-b421-4d2cae898655")
-	)
-	(wire
-		(pts
-			(xy 436.88 110.49) (xy 453.39 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e9f2dfe-87e5-45ee-92ed-142994790e9c")
 	)
 	(polyline
 		(pts
@@ -31295,7 +31771,7 @@
 	)
 	(wire
 		(pts
-			(xy 436.88 110.49) (xy 433.07 110.49)
+			(xy 433.07 110.49) (xy 453.39 110.49)
 		)
 		(stroke
 			(width 0)
@@ -31462,6 +31938,16 @@
 			(type default)
 		)
 		(uuid "1dad2d70-1a77-4624-8515-4b5860d06adc")
+	)
+	(wire
+		(pts
+			(xy 264.16 293.37) (xy 262.89 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1deac7eb-a4fb-4b30-9240-7004023d9d85")
 	)
 	(bus
 		(pts
@@ -31845,6 +32331,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 275.59) (xy 243.84 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2539ea23-0a5f-4f40-b7fe-99a510a4dc53")
+	)
+	(wire
+		(pts
 			(xy 121.92 340.36) (xy 128.27 340.36)
 		)
 		(stroke
@@ -31913,6 +32409,16 @@
 		)
 		(uuid "26e19a61-88c4-4eeb-be18-a380d6d366e3")
 	)
+	(wire
+		(pts
+			(xy 270.51 346.71) (xy 270.51 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26e5a4d5-36ce-40c7-80f0-a07f3ce72378")
+	)
 	(bus
 		(pts
 			(xy 41.91 87.63) (xy 165.1 87.63)
@@ -31972,6 +32478,16 @@
 			(type default)
 		)
 		(uuid "27b0ca6c-642a-4aa2-9b70-56120fe76806")
+	)
+	(wire
+		(pts
+			(xy 256.54 326.39) (xy 264.16 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d5c43b-7a7d-4447-a52d-1d18658f0156")
 	)
 	(wire
 		(pts
@@ -32095,6 +32611,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 346.71) (xy 250.19 303.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2afd0992-61fd-44d3-9eb6-a6d24eeb20de")
+	)
+	(wire
+		(pts
 			(xy 270.51 212.09) (xy 275.59 212.09)
 		)
 		(stroke
@@ -32202,6 +32728,16 @@
 			(type default)
 		)
 		(uuid "2e0a4673-dc8e-4285-ae8e-fa2fc4a87b32")
+	)
+	(wire
+		(pts
+			(xy 215.9 349.25) (xy 215.9 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2c316f-f9db-4416-8b8c-3f211a58cc35")
 	)
 	(wire
 		(pts
@@ -32435,6 +32971,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 275.59) (xy 252.73 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31ef37cb-0551-43e7-9a2f-0646c783fe3f")
+	)
+	(wire
+		(pts
 			(xy 382.27 152.4) (xy 386.08 152.4)
 		)
 		(stroke
@@ -32502,6 +33048,16 @@
 			(type default)
 		)
 		(uuid "326d7bc0-08a1-4db3-95db-d914ff2f3dd4")
+	)
+	(wire
+		(pts
+			(xy 238.76 349.25) (xy 238.76 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3283df3d-26d4-4949-ac07-3b0dbed481a8")
 	)
 	(wire
 		(pts
@@ -32745,6 +33301,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 342.9) (xy 256.54 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3792e08b-ea50-42c6-88b8-ac4866129d59")
+	)
+	(wire
+		(pts
 			(xy 109.22 340.36) (xy 109.22 342.9)
 		)
 		(stroke
@@ -32772,6 +33338,16 @@
 			(type default)
 		)
 		(uuid "38157a6d-cc8f-468e-bdb7-dd3907b197e0")
+	)
+	(wire
+		(pts
+			(xy 240.03 271.78) (xy 243.84 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3864960c-f6f7-445a-a94f-a0e20b90507c")
 	)
 	(wire
 		(pts
@@ -32873,6 +33449,16 @@
 		)
 		(uuid "3a404acd-5d81-414a-a62a-1d33a647ce01")
 	)
+	(wire
+		(pts
+			(xy 226.06 345.44) (xy 234.95 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a958365-9e40-48df-ac99-f05a50b1c528")
+	)
 	(bus
 		(pts
 			(xy 36.83 224.79) (xy 36.83 228.6)
@@ -32965,6 +33551,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 260.35) (xy 252.73 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cbf40fb-eeb2-4714-8b1c-df085277b447")
+	)
+	(wire
+		(pts
 			(xy 330.2 299.72) (xy 335.28 299.72)
 		)
 		(stroke
@@ -33015,6 +33611,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 341.63) (xy 218.44 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ded7479-c395-45e4-8200-53403a64565b")
+	)
+	(wire
+		(pts
 			(xy 294.64 53.34) (xy 297.18 53.34)
 		)
 		(stroke
@@ -33062,6 +33668,16 @@
 			(type default)
 		)
 		(uuid "3efd1c30-5816-43c6-999b-e8cc5cc99be6")
+	)
+	(wire
+		(pts
+			(xy 270.51 350.52) (xy 269.24 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efebcd8-a2a9-47e5-a860-bb016968b851")
 	)
 	(wire
 		(pts
@@ -33332,6 +33948,16 @@
 			(type default)
 		)
 		(uuid "44bea48b-ce8d-4293-ac3e-c2d541ccae15")
+	)
+	(wire
+		(pts
+			(xy 270.51 342.9) (xy 270.51 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44c7ed81-d073-4100-b966-5c3a4553149e")
 	)
 	(wire
 		(pts
@@ -33635,6 +34261,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 110.49) (xy 473.71 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49ee1b3a-9768-489c-9426-746a88f8c534")
+	)
+	(wire
+		(pts
 			(xy 80.01 261.62) (xy 80.01 280.67)
 		)
 		(stroke
@@ -33835,6 +34471,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 252.73) (xy 252.73 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ea591a0-dcd8-4559-adac-773b6cfdfec3")
+	)
+	(wire
+		(pts
 			(xy 111.76 83.82) (xy 104.14 83.82)
 		)
 		(stroke
@@ -33905,7 +34551,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 314.96) (xy 238.76 363.22)
+			(xy 238.76 314.96) (xy 238.76 349.25)
 		)
 		(stroke
 			(width 0)
@@ -34275,7 +34921,7 @@
 	)
 	(wire
 		(pts
-			(xy 436.88 107.95) (xy 436.88 110.49)
+			(xy 436.88 107.95) (xy 436.88 115.57)
 		)
 		(stroke
 			(width 0)
@@ -34355,6 +35001,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 342.9) (xy 270.51 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "587a26cd-deed-4e7a-9af6-7fef0f62beac")
+	)
+	(wire
+		(pts
 			(xy 22.86 101.6) (xy 39.37 101.6)
 		)
 		(stroke
@@ -34395,6 +35051,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 341.63) (xy 231.14 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "594f829e-2448-4ffe-b814-1c8b30b232f8")
+	)
+	(wire
+		(pts
 			(xy 560.07 137.16) (xy 560.07 132.08)
 		)
 		(stroke
@@ -34412,6 +35078,16 @@
 			(type default)
 		)
 		(uuid "59a30af9-c40b-4ab5-bdd5-cd103e7f6314")
+	)
+	(wire
+		(pts
+			(xy 252.73 279.4) (xy 252.73 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59e6b0fc-44d9-4026-b296-fe237ae7fac0")
 	)
 	(wire
 		(pts
@@ -34545,7 +35221,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 326.39) (xy 264.16 326.39)
+			(xy 228.6 326.39) (xy 256.54 326.39)
 		)
 		(stroke
 			(width 0)
@@ -34735,6 +35411,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 260.35) (xy 243.84 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6060c367-3c50-4b6d-ae22-6d236e7febc7")
+	)
+	(wire
+		(pts
 			(xy 419.1 256.54) (xy 425.45 256.54)
 		)
 		(stroke
@@ -34872,6 +35558,16 @@
 			(type default)
 		)
 		(uuid "62befd17-00b6-4212-b89b-48dba1b7d01d")
+	)
+	(wire
+		(pts
+			(xy 215.9 353.06) (xy 218.44 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c8122d-9a86-474d-8096-b0f9a85a9a18")
 	)
 	(wire
 		(pts
@@ -35305,6 +36001,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 292.1) (xy 264.16 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb7cc40-445f-4e30-910c-69d687be2500")
+	)
+	(wire
+		(pts
 			(xy 332.74 302.26) (xy 335.28 302.26)
 		)
 		(stroke
@@ -35325,7 +36031,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 318.77) (xy 234.95 367.03)
+			(xy 234.95 318.77) (xy 234.95 345.44)
 		)
 		(stroke
 			(width 0)
@@ -35442,6 +36148,16 @@
 			(type default)
 		)
 		(uuid "6e0d69b1-6fb2-422c-8d00-52e003ee4b53")
+	)
+	(wire
+		(pts
+			(xy 242.57 353.06) (xy 242.57 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e44b502-5262-43e1-9c3e-d98f3191e4d4")
 	)
 	(wire
 		(pts
@@ -35582,6 +36298,16 @@
 			(type default)
 		)
 		(uuid "72b2493f-61ed-433c-b494-d7186e854d39")
+	)
+	(wire
+		(pts
+			(xy 254 293.37) (xy 254 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72c4e9b3-5101-4300-a4b2-9ab30eebe664")
 	)
 	(wire
 		(pts
@@ -35842,6 +36568,16 @@
 			(type default)
 		)
 		(uuid "77559bbf-14f5-4773-a72e-07ea84ba80c5")
+	)
+	(wire
+		(pts
+			(xy 234.95 345.44) (xy 234.95 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "775835a5-55ca-4a7f-a114-3406946a6e8f")
 	)
 	(bus
 		(pts
@@ -36115,6 +36851,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 271.78) (xy 252.73 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c0b5dda-50a4-4cc8-a1fe-47a914066dde")
+	)
+	(wire
+		(pts
 			(xy 481.33 114.3) (xy 481.33 115.57)
 		)
 		(stroke
@@ -36285,6 +37031,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 271.78) (xy 252.73 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803e87b2-4004-4664-9c1d-14e1e1c8bfba")
+	)
+	(wire
+		(pts
 			(xy 228.6 307.34) (xy 246.38 307.34)
 		)
 		(stroke
@@ -36302,6 +37058,16 @@
 			(type default)
 		)
 		(uuid "80a29567-074c-4a73-9134-a838f5ad7a65")
+	)
+	(wire
+		(pts
+			(xy 215.9 345.44) (xy 218.44 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a50400-8e42-43ec-b431-2a7cb083f788")
 	)
 	(wire
 		(pts
@@ -36455,7 +37221,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 322.58) (xy 231.14 374.65)
+			(xy 231.14 322.58) (xy 231.14 341.63)
 		)
 		(stroke
 			(width 0)
@@ -36735,6 +37501,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 341.63) (xy 215.9 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e2043a-4025-4852-b4af-d70f6ef7be9a")
+	)
+	(wire
+		(pts
 			(xy 71.12 325.12) (xy 83.82 325.12)
 		)
 		(stroke
@@ -36842,16 +37618,6 @@
 			(type default)
 		)
 		(uuid "8c7816e8-e8ca-4ffd-b038-2857e7ff8fef")
-	)
-	(wire
-		(pts
-			(xy 477.52 115.57) (xy 477.52 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ca617d6-70ac-450c-917d-462f0c205391")
 	)
 	(wire
 		(pts
@@ -37265,16 +38031,6 @@
 	)
 	(wire
 		(pts
-			(xy 477.52 111.76) (xy 473.71 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93badfa6-2179-42c7-aeb7-7c16b00e537c")
-	)
-	(wire
-		(pts
 			(xy 533.4 218.44) (xy 533.4 220.98)
 		)
 		(stroke
@@ -37412,6 +38168,16 @@
 			(type default)
 		)
 		(uuid "95dd8774-a25b-4372-bffd-ff748fbc7a63")
+	)
+	(wire
+		(pts
+			(xy 251.46 264.16) (xy 252.73 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9620e86e-d71d-4506-946d-15386b038b48")
 	)
 	(wire
 		(pts
@@ -37652,6 +38418,16 @@
 			(type default)
 		)
 		(uuid "9aa1e9ed-e901-4d6e-8138-89380d8aa8f3")
+	)
+	(wire
+		(pts
+			(xy 252.73 267.97) (xy 252.73 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aabe39a-6696-4a7e-ab30-57d9138b26b7")
 	)
 	(wire
 		(pts
@@ -37965,6 +38741,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 267.97) (xy 252.73 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ad77d2-eeba-452f-b19b-441b612186eb")
+	)
+	(wire
+		(pts
 			(xy 436.88 107.95) (xy 457.2 107.95)
 		)
 		(stroke
@@ -38032,6 +38818,16 @@
 			(type default)
 		)
 		(uuid "a45d75c5-3bce-4099-abac-de3c46244a52")
+	)
+	(wire
+		(pts
+			(xy 226.06 349.25) (xy 238.76 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d4dd4c-595c-4385-a807-d90b32d36700")
 	)
 	(wire
 		(pts
@@ -38425,6 +39221,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 349.25) (xy 218.44 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abbee6f4-05ba-45aa-b597-995dc9b41a6a")
+	)
+	(wire
+		(pts
 			(xy 378.46 163.83) (xy 378.46 165.1)
 		)
 		(stroke
@@ -38582,6 +39388,16 @@
 			(type default)
 		)
 		(uuid "ae3c69f7-11ab-4574-ae66-dba7fe84eda6")
+	)
+	(wire
+		(pts
+			(xy 231.14 341.63) (xy 231.14 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebc3211-71f0-4c26-99bf-c2b20d9a6bdd")
 	)
 	(wire
 		(pts
@@ -38755,6 +39571,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 334.01) (xy 205.74 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24e93d9-f390-4f04-9714-b313c65641f4")
+	)
+	(wire
+		(pts
 			(xy 176.53 359.41) (xy 242.57 359.41)
 		)
 		(stroke
@@ -38762,6 +39588,16 @@
 			(type default)
 		)
 		(uuid "b252ddcf-cdc1-41ec-bb4a-906fd0c2bd65")
+	)
+	(wire
+		(pts
+			(xy 250.19 346.71) (xy 261.62 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29c8d7a-10a1-4745-9fb6-9c2829b03836")
 	)
 	(wire
 		(pts
@@ -39102,16 +39938,6 @@
 			(type default)
 		)
 		(uuid "b6dc1d96-6ef7-42f7-a78a-1ce0c4299bba")
-	)
-	(wire
-		(pts
-			(xy 436.88 110.49) (xy 436.88 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7172da4-cb60-45e1-84e1-3d06f509ca58")
 	)
 	(wire
 		(pts
@@ -39765,6 +40591,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 335.28) (xy 204.47 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2ebaa6e-efcc-40d5-b6cf-adb1972870e2")
+	)
+	(wire
+		(pts
 			(xy 101.6 350.52) (xy 101.6 355.6)
 		)
 		(stroke
@@ -40095,7 +40931,7 @@
 	)
 	(wire
 		(pts
-			(xy 453.39 110.49) (xy 477.52 110.49)
+			(xy 453.39 110.49) (xy 473.71 110.49)
 		)
 		(stroke
 			(width 0)
@@ -40132,6 +40968,16 @@
 			(type default)
 		)
 		(uuid "c9e1adf3-3dba-486c-a976-f4f369c606e3")
+	)
+	(wire
+		(pts
+			(xy 256.54 342.9) (xy 256.54 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e5477f-cdf1-4e9e-b753-9122f645aaea")
 	)
 	(wire
 		(pts
@@ -40315,6 +41161,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 279.4) (xy 252.73 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccc60e2d-e3f5-4159-afa0-f893e29a5f02")
+	)
+	(wire
+		(pts
 			(xy 299.72 312.42) (xy 299.72 317.5)
 		)
 		(stroke
@@ -40392,6 +41248,16 @@
 			(type default)
 		)
 		(uuid "ceb1d392-28fb-49db-860c-503b3dbcb9de")
+	)
+	(wire
+		(pts
+			(xy 252.73 256.54) (xy 252.73 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebba375-d810-4fef-b2fa-79ae32d74b4b")
 	)
 	(wire
 		(pts
@@ -40482,6 +41348,16 @@
 			(type default)
 		)
 		(uuid "d05b30c6-0ffc-4259-880d-31b0263222c5")
+	)
+	(wire
+		(pts
+			(xy 226.06 353.06) (xy 242.57 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0c4574b-d46f-474e-b0f3-bcc22bbd5dae")
 	)
 	(wire
 		(pts
@@ -40815,6 +41691,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 252.73) (xy 243.84 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8378100-9210-4287-985e-3fab17214d1c")
+	)
+	(wire
+		(pts
 			(xy 400.05 311.15) (xy 425.45 311.15)
 		)
 		(stroke
@@ -40945,7 +41831,7 @@
 	)
 	(wire
 		(pts
-			(xy 477.52 110.49) (xy 477.52 107.95)
+			(xy 477.52 107.95) (xy 477.52 115.57)
 		)
 		(stroke
 			(width 0)
@@ -40955,7 +41841,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 311.15) (xy 242.57 359.41)
+			(xy 242.57 311.15) (xy 242.57 353.06)
 		)
 		(stroke
 			(width 0)
@@ -40972,16 +41858,6 @@
 			(type default)
 		)
 		(uuid "dac71e43-490f-48e2-84e2-bf1def3a0864")
-	)
-	(wire
-		(pts
-			(xy 477.52 111.76) (xy 477.52 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dada4232-ff6e-4d18-b641-6c9454a3ddc1")
 	)
 	(wire
 		(pts
@@ -41035,7 +41911,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 307.34) (xy 246.38 355.6)
+			(xy 246.38 307.34) (xy 246.38 350.52)
 		)
 		(stroke
 			(width 0)
@@ -41135,6 +42011,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 264.16) (xy 243.84 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded40b79-c355-4f01-aa53-aadef9fa91c5")
+	)
+	(wire
+		(pts
 			(xy 372.11 246.38) (xy 375.92 246.38)
 		)
 		(stroke
@@ -41195,6 +42081,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 345.44) (xy 215.9 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e02b3277-d3c1-4c92-8134-690343ccb0d8")
+	)
+	(wire
+		(pts
 			(xy 320.04 299.72) (xy 322.58 299.72)
 		)
 		(stroke
@@ -41212,6 +42108,16 @@
 			(type default)
 		)
 		(uuid "e0441cb9-5dd2-4e49-bb10-5b88c388314f")
+	)
+	(wire
+		(pts
+			(xy 252.73 264.16) (xy 252.73 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e063d43b-e867-417e-9f98-da464b4c1d54")
 	)
 	(bus
 		(pts
@@ -41295,6 +42201,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 341.63) (xy 270.51 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e25f98d7-db61-4fa7-ba49-69427864a8bf")
+	)
+	(wire
+		(pts
 			(xy 402.59 121.92) (xy 406.4 121.92)
 		)
 		(stroke
@@ -41332,16 +42248,6 @@
 			(type default)
 		)
 		(uuid "e3408627-07d6-4906-9d3b-f41dcc9bd461")
-	)
-	(wire
-		(pts
-			(xy 473.71 111.76) (xy 473.71 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e36e6cfd-8a81-4462-901d-67d9f6c0b4ce")
 	)
 	(wire
 		(pts
@@ -41502,6 +42408,16 @@
 			(type default)
 		)
 		(uuid "e56348a2-f60f-4530-b767-69fa9304b06c")
+	)
+	(wire
+		(pts
+			(xy 269.24 346.71) (xy 270.51 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e57787ec-0126-410e-82c0-e08fa6a93990")
 	)
 	(wire
 		(pts
@@ -41692,6 +42608,16 @@
 			(type default)
 		)
 		(uuid "e9276832-61ce-4329-ba1f-412129fdf1d2")
+	)
+	(wire
+		(pts
+			(xy 246.38 350.52) (xy 261.62 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9509221-6ad6-4c97-8cbe-4be91b212fad")
 	)
 	(wire
 		(pts
@@ -41933,6 +42859,16 @@
 		)
 		(uuid "ec76e153-ce16-4911-babd-3713e177a12e")
 	)
+	(wire
+		(pts
+			(xy 252.73 252.73) (xy 252.73 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec9019c8-4259-42aa-9037-b518e7c62ce7")
+	)
 	(polyline
 		(pts
 			(xy 543.56 64.77) (xy 543.56 67.31)
@@ -41982,6 +42918,16 @@
 			(type default)
 		)
 		(uuid "edcb6bbe-4667-4c87-abcb-25263ddadd79")
+	)
+	(wire
+		(pts
+			(xy 240.03 267.97) (xy 243.84 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edda7714-5d46-447e-884b-76b7b5c439cb")
 	)
 	(wire
 		(pts
@@ -42085,6 +43031,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 350.52) (xy 246.38 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef738ed4-1a1d-4a3b-bbf5-025b47f58104")
+	)
+	(wire
+		(pts
 			(xy 496.57 77.47) (xy 497.84 77.47)
 		)
 		(stroke
@@ -42092,6 +43048,16 @@
 			(type default)
 		)
 		(uuid "ef89bcc0-b97a-4a36-9a98-fba18c4830cf")
+	)
+	(wire
+		(pts
+			(xy 240.03 279.4) (xy 243.84 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef99568e-e8d4-41a2-ad6e-eb6513f8f5d9")
 	)
 	(wire
 		(pts
@@ -42105,7 +43071,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 374.65) (xy 250.19 303.53)
+			(xy 250.19 374.65) (xy 250.19 346.71)
 		)
 		(stroke
 			(width 0)
@@ -43223,6 +44189,16 @@
 		)
 		(uuid "192a7d3c-0b80-4f2f-bf1d-409e38727a44")
 	)
+	(label "D2"
+		(at 240.03 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1986f63b-e443-407b-b232-e5bd33bcd43b")
+	)
 	(label "D'2"
 		(at 548.64 203.2 180)
 		(effects
@@ -43282,6 +44258,16 @@
 			(justify left bottom)
 		)
 		(uuid "1cf845da-b401-46ad-8b77-4e952e920fd1")
+	)
+	(label "D0"
+		(at 240.03 279.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d1994ba-9f56-4f29-98ad-a9c50af32b26")
 	)
 	(label "IOB3"
 		(at 257.81 314.96 0)
@@ -43593,6 +44579,16 @@
 		)
 		(uuid "302f7743-2b9a-4e0c-b650-c9d065baccb8")
 	)
+	(label "D6"
+		(at 240.03 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30655def-598d-4b13-8f70-57cf0e773c27")
+	)
 	(label "A'5"
 		(at 419.1 248.92 0)
 		(effects
@@ -43712,6 +44708,16 @@
 			(justify left bottom)
 		)
 		(uuid "38235b03-6ccf-47ac-b3cc-966341406755")
+	)
+	(label "D1"
+		(at 240.03 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "387f7fc4-a896-466b-8429-696ab39f08dd")
 	)
 	(label "Y'7"
 		(at 463.55 160.02 0)
@@ -44293,6 +45299,16 @@
 		)
 		(uuid "5d7ca470-c97c-4795-b346-9f9e34e1e2bb")
 	)
+	(label "D5"
+		(at 240.03 260.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d7f0df3-6a66-4243-8078-1e5eb1eb4c99")
+	)
 	(label "A9"
 		(at 372.11 217.17 0)
 		(effects
@@ -44422,6 +45438,16 @@
 			(justify left bottom)
 		)
 		(uuid "631964ef-514a-4842-8c41-935e427c7101")
+	)
+	(label "D7"
+		(at 240.03 252.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "639e5f1f-3ff4-426c-8023-eebe8df3610b")
 	)
 	(label "D7"
 		(at 370.84 336.55 0)
@@ -45753,6 +46779,16 @@
 		)
 		(uuid "adda47be-9359-4ab2-a2a0-49634eb180d4")
 	)
+	(label "D4"
+		(at 240.03 264.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ade93fdd-028d-4feb-85bd-150a3a52d894")
+	)
 	(label "Y0"
 		(at 302.26 96.52 0)
 		(effects
@@ -46923,6 +47959,16 @@
 		)
 		(uuid "fea9a2ec-d8f1-4c0a-9c3f-d3fc9dd0d66d")
 	)
+	(label "D3"
+		(at 240.03 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff04da69-8df7-4eb8-89f8-f0ec67f7aa68")
+	)
 	(label "IOA7"
 		(at 177.8 330.2 0)
 		(effects
@@ -48092,6 +49138,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "X12")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 260.35 270)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1091a55d-5f35-4d49-b35f-e2f54f909df4")
+		(property "Reference" "RN2"
+			(at 247.904 258.318 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 260.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 258.318 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "0f5c19f3-f0d0-4c71-86ac-1b236dd668a1")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 3)
 				)
 			)
 		)
@@ -49338,6 +50472,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 270.51 341.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1e824668-44ad-4586-b1a3-63528be58d49")
+		(property "Reference" "#PWR095"
+			(at 270.51 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 267.208 340.106 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 270.51 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f7142a7-96c2-420f-8b45-01de7303c6ac")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:74LS00")
 		(at 490.22 76.2 0)
 		(mirror y)
@@ -50546,8 +51745,96 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 265.43 346.71 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "29d57884-b157-466d-942f-90f4bd592ffb")
+		(property "Reference" "RN1"
+			(at 276.352 346.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 265.43 346.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 265.43 344.678 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 265.43 346.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 265.43 346.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 217.17 340.36 0)
+		(at 204.47 335.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -50555,7 +51842,7 @@
 		(dnp no)
 		(uuid "2ce34065-3f7a-4dd7-bcc7-f01621b7f14a")
 		(property "Reference" "#PWR088"
-			(at 217.17 346.71 0)
+			(at 204.47 341.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50564,7 +51851,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 217.17 344.17 0)
+			(at 204.47 339.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50572,7 +51859,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 340.36 0)
+			(at 204.47 335.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50581,7 +51868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 340.36 0)
+			(at 204.47 335.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50590,7 +51877,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 340.36 0)
+			(at 204.47 335.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50806,6 +52093,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "#PWR063")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 222.25 345.44 90)
+		(unit 5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "319e59c1-71a0-4f7d-93cb-0c87c633f12f")
+		(property "Reference" "RN1"
+			(at 210.566 345.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 222.25 345.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 222.25 347.472 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 222.25 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 222.25 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 5)
 				)
 			)
 		)
@@ -53072,6 +54447,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 275.59 270)
+		(unit 7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4be43e14-dff8-444b-a3b7-8e6b3e6094cb")
+		(property "Reference" "RN2"
+			(at 247.904 273.558 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 275.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 273.558 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "a4d935c7-55ca-43c9-9fa6-54d948029c11")
+		)
+		(pin "5"
+			(uuid "94d05033-4e37-4cb7-b3bb-14f948d4ab53")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "daf9d48f-b7a6-40b1-be3f-ffd1b396857c")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "7a3765bb-cc69-4ac9-84fa-e98ecd032050")
+		)
+		(pin "6"
+			(uuid "3100d25e-d11d-4867-ad3b-7c4a28f624c6")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:4116")
 		(at 378.46 130.81 0)
 		(unit 1)
@@ -54513,6 +55976,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 265.43 342.9 270)
+		(unit 7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "57a98507-6ce7-4457-88e0-84c6830a7d00")
+		(property "Reference" "RN1"
+			(at 276.352 342.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 265.43 342.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 265.43 340.868 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 265.43 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 265.43 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:R")
 		(at 502.92 44.45 0)
 		(mirror x)
@@ -54881,6 +56432,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "R3")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 222.25 341.63 90)
+		(unit 6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ff11ce1-cddd-415f-8d73-a5212db2abf6")
+		(property "Reference" "RN1"
+			(at 210.566 341.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 222.25 341.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 222.25 343.662 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 222.25 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 222.25 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 6)
 				)
 			)
 		)
@@ -55945,6 +57584,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 252.73 251.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e6a114c-f273-4a37-9939-47d17934fd92")
+		(property "Reference" "#PWR097"
+			(at 252.73 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 252.73 247.904 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 252.73 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "91347258-40b5-470b-a657-bd1d4f79d0f1")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:74LS00")
 		(at 505.46 351.79 0)
 		(mirror y)
@@ -56068,7 +57772,7 @@
 			)
 		)
 		(property "Value" "BC548C"
-			(at 279.4 304.8 0)
+			(at 287.528 304.038 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57378,6 +59082,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 267.97 270)
+		(unit 5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80788dcf-71f4-43d3-b409-4161a8e0c14e")
+		(property "Reference" "RN2"
+			(at 247.904 265.938 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 267.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 265.938 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "94d05033-4e37-4cb7-b3bb-14f948d4ab53")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "daf9d48f-b7a6-40b1-be3f-ffd1b396857c")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "b2170134-f695-4216-96b2-50678f186f7a")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:C")
 		(at 113.03 316.23 0)
 		(mirror y)
@@ -57940,6 +59732,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 259.08 293.37 270)
+		(unit 8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86b364c5-9fbd-4ad0-bd8a-ab904e57b86a")
+		(property "Reference" "RN1"
+			(at 259.334 289.306 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 259.08 291.084 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 259.08 291.338 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 259.08 293.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 259.08 293.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:Joiner")
 		(at 553.72 121.92 0)
 		(unit 1)
@@ -58223,6 +60103,94 @@
 			(project "CCE_MC-1000"
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 252.73 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "88552a77-2b4a-484c-944f-41c727d5a807")
+		(property "Reference" "RN2"
+			(at 247.904 250.698 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 252.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 250.698 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "572594a2-26d6-41fb-9426-4aac28a73b3a")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
 					(unit 1)
 				)
 			)
@@ -58603,6 +60571,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 215.9 341.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b75a0e8-9861-4404-b869-18eb9c3c0262")
+		(property "Reference" "#PWR096"
+			(at 215.9 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 212.598 339.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 215.9 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "18de6e68-0e1b-4239-a787-8e4e0a89219f")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:74LS32")
 		(at 120.015 48.26 0)
 		(mirror x)
@@ -58910,6 +60943,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 222.25 353.06 90)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e18915e-4c11-4158-b419-2f2f5f2bdf09")
+		(property "Reference" "RN1"
+			(at 210.566 353.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 222.25 353.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 222.25 355.092 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 222.25 353.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 222.25 353.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 505.46 364.49 0)
 		(unit 1)
@@ -59173,6 +61294,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "X2")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 264.16 270)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9399be2a-b077-41ba-9afb-0a2885ca899f")
+		(property "Reference" "RN2"
+			(at 247.904 262.128 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 264.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 262.128 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "daf9d48f-b7a6-40b1-be3f-ffd1b396857c")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "e145f971-f745-45ba-84a1-6b9378ec8951")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 4)
 				)
 			)
 		)
@@ -60289,6 +62498,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 265.43 350.52 270)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a3704262-44d3-452b-bfab-2a396191cd39")
+		(property "Reference" "RN1"
+			(at 276.352 350.266 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 265.43 350.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 265.43 348.488 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 265.43 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 265.43 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:Joiner")
 		(at 515.62 162.56 90)
 		(unit 1)
@@ -61215,6 +63512,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 279.4 270)
+		(unit 8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b6077b93-43fa-41d9-b0bb-dd67a1c3fe9b")
+		(property "Reference" "RN2"
+			(at 247.904 277.368 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 279.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 277.368 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "a4d935c7-55ca-43c9-9fa6-54d948029c11")
+		)
+		(pin "5"
+			(uuid "94d05033-4e37-4cb7-b3bb-14f948d4ab53")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "6d87d84f-6e2c-42a2-ae70-b3aee9fd8629")
+		)
+		(pin "4"
+			(uuid "daf9d48f-b7a6-40b1-be3f-ffd1b396857c")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "10fd788b-5996-4187-aff5-1c04c0dd6c98")
+		)
+		(pin "6"
+			(uuid "3100d25e-d11d-4867-ad3b-7c4a28f624c6")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 153.67 334.01 0)
 		(unit 1)
@@ -61543,6 +63928,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "#PWR040")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 256.54 270)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b79ce552-4971-4568-b9f8-7139e8cc0093")
+		(property "Reference" "RN2"
+			(at 247.904 254.508 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 256.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 254.508 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "4a3307ea-55b8-42ea-ab7d-6d8ff39aa460")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 2)
 				)
 			)
 		)
@@ -65426,6 +67899,94 @@
 		)
 	)
 	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 222.25 349.25 90)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e7719233-028c-4d86-bcf2-39c990eaece0")
+		(property "Reference" "RN1"
+			(at 210.566 349.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 222.25 349.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 222.25 351.282 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 222.25 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 222.25 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "6c9bc4b2-0933-46a9-8920-89933be2734d")
+		)
+		(pin "9"
+			(uuid "b927cd83-cede-446c-bd98-969fcf72a2ac")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "ade388a4-13f3-42b0-8b8e-9ad93ddce644")
+		)
+		(pin "3"
+			(uuid "c7ee61be-bc87-466a-8ea4-03332ee7a9bc")
+		)
+		(pin "1"
+			(uuid "aeb53827-ec1e-4209-8efb-5b454aec656b")
+		)
+		(pin "6"
+			(uuid "28a288d9-a5e5-4a37-9372-d2dbe2b3093c")
+		)
+		(pin "2"
+			(uuid "0dba2e0a-44b3-40b4-83d5-fe708f53e4af")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN1")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:74LS125")
 		(at 441.96 82.55 0)
 		(mirror x)
@@ -66104,6 +68665,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 264.16 292.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f075cce1-9447-4921-85de-389fe3b7ca93")
+		(property "Reference" "#PWR094"
+			(at 264.16 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 264.16 288.544 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 264.16 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 264.16 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3242ced4-ad82-47ae-9c56-2d16dbf5a39b")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CCE_MC-1000:Joiner")
 		(at 553.72 137.16 0)
 		(unit 1)
@@ -66452,6 +69078,94 @@
 				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
 					(reference "U12")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CCE_MC-1000:R_Network08_Split")
+		(at 247.65 271.78 270)
+		(unit 6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f367c087-94df-4665-ac0c-db4bde62ec7e")
+		(property "Reference" "RN2"
+			(at 247.904 269.748 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 247.65 271.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CCE_MC-1000:R_Array_SIP9"
+			(at 247.65 269.748 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
+			(at 247.65 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "8 resistor network, star topology, bussed resistors, split"
+			(at 247.65 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "1beb6898-ab19-4115-aead-fac3d08fbe78")
+		)
+		(pin "5"
+			(uuid "94d05033-4e37-4cb7-b3bb-14f948d4ab53")
+		)
+		(pin "9"
+			(uuid "23b783b0-2953-4dad-9bf0-51064fb147fa")
+		)
+		(pin "8"
+			(uuid "faf7aef9-2650-433e-9adc-63ab2d273a2e")
+		)
+		(pin "4"
+			(uuid "daf9d48f-b7a6-40b1-be3f-ffd1b396857c")
+		)
+		(pin "3"
+			(uuid "27c52bbc-d9b0-454c-9595-67aaf8d36d8c")
+		)
+		(pin "1"
+			(uuid "8cb509bf-57bc-4f5f-9153-9ced4be43c4a")
+		)
+		(pin "6"
+			(uuid "3100d25e-d11d-4867-ad3b-7c4a28f624c6")
+		)
+		(pin "2"
+			(uuid "d27f685c-94ea-4a40-9e22-5b1f3d6e47fe")
+		)
+		(instances
+			(project "CCE_MC-1000"
+				(path "/3ecfb8df-517e-4908-ab87-341656ac2c32"
+					(reference "RN2")
+					(unit 6)
 				)
 			)
 		)

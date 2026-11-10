@@ -1,4 +1,4 @@
-27423552015433340
+27425346304471771
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -3072,6 +3072,13 @@ R_13.11
 0
 2
 2
+CCE_MC-1000
+R_Array_SIP9
+9-pin Resistor SIP pack
+R
+0
+9
+9
 CCE_MC-1000
 T_2.54
 
