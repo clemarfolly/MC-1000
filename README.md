@@ -1,5 +1,7 @@
 # CCE MC-1000
 
+**Português** | [English](README.en.md)
+
 <p align="center">
 <img height="250" alt="mc1000_anuncio" src="https://github.com/user-attachments/assets/ace2b89e-2dba-49c5-bac9-281080eb4113" />
 </p>
