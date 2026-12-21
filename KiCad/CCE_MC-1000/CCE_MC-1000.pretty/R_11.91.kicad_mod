@@ -15,4 +15,15 @@
     (fp_line (start 0.0 4.21) (end 0.0 1.83) (stroke (width 0.4) (type solid)) (layer F.SilkS) (uuid 003fc4d8-6453-4246-9c2b-7ad0e32f3003))
     (pad "1" thru_hole circle (at 0.0 -5.95 270) (size 1.8 1.8) (drill 0.6) (layers *.Cu *.Mask) (uuid c3cc7573-3daa-46f2-9388-9d3204ec9a73))
     (pad "2" thru_hole circle (at 0.0 5.95 270) (size 1.8 1.8) (drill 0.6) (layers *.Cu *.Mask) (uuid 2979c4cb-0e64-4ea4-9fcb-b5f2267cd813))
+	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+		(offset
+			(xyz 0 6.35 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

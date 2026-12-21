@@ -29,7 +29,7 @@ A reprodução do projeto foi realizada sem acesso físico à placa original, co
 
 ### Placa em 3D
 
-Visualização 3D da placa da Revisão 1, gerada pelo KiCad.
+Visualização 3D da placa da Revisão 1 montada, gerada pelo KiCad com os modelos 3D da biblioteca padrão.
 
  <p align="center">
   <img width="600" alt="MC-1000 em 3D, vista em perspectiva" src="Imagens/3D/MC-1000_3D_iso.png" />

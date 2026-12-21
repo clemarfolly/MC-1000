@@ -725,6 +725,17 @@
 			(uuid "d8639011-0518-4813-9716-2a6e6f21fcfa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -863,6 +874,17 @@
 			(uuid "1b402bdc-f4e4-434c-90bd-1d3fcb40c151")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -1001,6 +1023,17 @@
 			(uuid "6e265b29-bd4a-45ca-bb0e-f42417e10697")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -1101,6 +1134,17 @@
 			(uuid "d090fe22-c909-4c9e-af56-bda1fdb49301")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP28_15.24"
 		(layer "F.Cu")
@@ -1559,6 +1603,17 @@
 			(uuid "c4ac2832-c185-48e9-91a4-e6eb8e11ecc8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-28_W15.24mm.step"
+			(offset
+				(xyz -16.51 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP40_15.24"
 		(layer "F.Cu")
@@ -2149,6 +2204,17 @@
 			(uuid "e94ea1ce-4a69-4650-8732-7169b5074c7a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-40_W15.24mm.step"
+			(offset
+				(xyz -24.13 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:D_11.43_T2"
 		(layer "F.Cu")
@@ -2315,6 +2381,17 @@
 			(uuid "b8314aaf-e02a-4374-96c8-e3a65f582928")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step"
+			(offset
+				(xyz -5.08 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -2453,6 +2530,17 @@
 			(uuid "6eccaf06-d545-47cb-babc-98d89fe22e89")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -2553,6 +2641,17 @@
 			(uuid "1b533477-a300-4732-bc00-cb1e4df8911b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP20_7.62"
 		(layer "F.Cu")
@@ -2923,6 +3022,17 @@
 			(uuid "e38ee33b-4ff9-45a2-8402-817b289ac5e8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-20_W7.62mm.step"
+			(offset
+				(xyz -11.43 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_11.91"
 		(layer "F.Cu")
@@ -3061,6 +3171,17 @@
 			(uuid "9e98142c-a3f1-4d60-b93a-576f0db5f02b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -0 6.35 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_7.33"
 		(layer "F.Cu")
@@ -3161,6 +3282,17 @@
 			(uuid "8a336d7c-90bb-4b12-b70f-ad3d03569905")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.5mm_W5.0mm_P7.50mm.step"
+			(offset
+				(xyz -3.665 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -3487,6 +3619,17 @@
 			(uuid "8a8e1552-f14e-45c2-ac4a-e482ca26ce3e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -3587,6 +3730,17 @@
 			(uuid "9aebd1e2-622f-4e22-a2d0-e0b26c49854d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -3687,6 +3841,17 @@
 			(uuid "1130a75c-399a-4692-bebd-c3479e0a89ca")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -3787,6 +3952,17 @@
 			(uuid "060f7305-1d9d-486a-94f1-49e16d0db44c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -3925,6 +4101,17 @@
 			(uuid "97b99f96-4083-4691-bf21-3fea01d59802")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -4025,6 +4212,17 @@
 			(uuid "60a7eb61-1f0c-48ad-9bcd-6a3ef60b552b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:CP_2.54_T2"
 		(layer "F.Cu")
@@ -4134,6 +4332,17 @@
 			(uuid "8c4eafce-c4aa-49a7-b544-ed546d459cab")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+			(offset
+				(xyz 0.04 0.32 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:D_13.05"
 		(layer "F.Cu")
@@ -4300,6 +4509,17 @@
 			(uuid "2e7edd27-0f81-46e3-b132-898bce179169")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P12.70mm_Horizontal.step"
+			(offset
+				(xyz 6.35 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -4626,6 +4846,17 @@
 			(uuid "e381b24b-3c0c-4994-bac1-282d996dccc0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -4764,6 +4995,17 @@
 			(uuid "0f08cee6-976b-49eb-a51d-886244f0eaf0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:CP_7.65"
 		(layer "F.Cu")
@@ -5024,6 +5266,17 @@
 			(uuid "1fa4defd-85d6-454f-a78a-cf667d02d1d9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D16.0mm_P7.50mm.step"
+			(offset
+				(xyz 0.03 -2.65 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_2"
 		(layer "F.Cu")
@@ -5279,6 +5532,17 @@
 			(uuid "4b698675-d616-4a94-900d-effea5cd85a0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:CP_2.54_T4"
 		(layer "F.Cu")
@@ -5388,6 +5652,17 @@
 			(uuid "df248ef9-a485-4556-a5b6-4cb635a2d86f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+			(offset
+				(xyz -0.04 -0.32 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_9"
 		(layer "F.Cu")
@@ -6149,6 +6424,17 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_KK-254_AE-6410-09A_1x09_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.16 -3.82 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -6475,6 +6761,17 @@
 			(uuid "c331bf59-7f38-4e40-b5a6-30ccce04116a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP40_15.24"
 		(layer "F.Cu")
@@ -7064,6 +7361,17 @@
 			(uuid "20e172db-9c3d-46e7-9e84-717ddca90dee")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-40_W15.24mm.step"
+			(offset
+				(xyz -24.13 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -7202,6 +7510,17 @@
 			(uuid "c511f29f-8d54-4909-abbe-32fea55becd5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -7528,6 +7847,17 @@
 			(uuid "d7dbc75e-a645-4f95-bb73-1025b4b8e2fd")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_2"
 		(layer "F.Cu")
@@ -7746,6 +8076,17 @@
 			(uuid "8feabde3-be87-4318-9647-627f0ebc3c8a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -8038,6 +8379,17 @@
 			(uuid "b7b09172-1c3a-49c7-ab63-5103123baa5e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -8176,6 +8528,17 @@
 			(uuid "b3d31551-8ec1-4197-b239-9a4428001f15")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -8276,6 +8639,17 @@
 			(uuid "12032770-83fa-4c6b-9399-33fa15ab606e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP40_15.24"
 		(layer "F.Cu")
@@ -8865,6 +9239,17 @@
 			(uuid "cd9f4722-73c4-41df-a713-5890810b06bd")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-40_W15.24mm.step"
+			(offset
+				(xyz -24.13 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T5"
 		(layer "F.Cu")
@@ -8965,6 +9350,17 @@
 			(uuid "d616cacd-72af-4d31-90e3-248de3077ed0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP3_5.08"
 		(layer "F.Cu")
@@ -9141,6 +9537,17 @@
 			(uuid "0b48da1b-1120-4e65-8886-a0729a9e8100")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+			(offset
+				(xyz 2.54 -0.43 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -9241,6 +9648,17 @@
 			(uuid "856d0c9b-3ab2-4df7-83ef-c230bfc67bfa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -9545,6 +9963,17 @@
 			(uuid "f9c2aefc-6437-4ae6-9d32-983888a5fe63")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -9645,6 +10074,17 @@
 			(uuid "ad32e225-72e4-4150-8f90-85e53a81195a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -9745,6 +10185,17 @@
 			(uuid "e3e2f0f3-507d-426e-a0e2-b0539f51f93a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_13.11"
 		(layer "F.Cu")
@@ -9883,6 +10334,17 @@
 			(uuid "432f093d-8ccd-4fb9-a806-70cc663d8a82")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -10021,6 +10483,17 @@
 			(uuid "0252c562-4a95-405a-8bdc-83bf9ee8f443")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP8_7.62"
 		(layer "F.Cu")
@@ -10259,6 +10732,17 @@
 			(uuid "2af6e4a3-aa24-434e-9fad-c0dbc6e9f3bf")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step"
+			(offset
+				(xyz -3.81 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_13.11"
 		(layer "F.Cu")
@@ -10397,6 +10881,17 @@
 			(uuid "c4e1a44b-072b-4197-acf9-a5f510fb7d63")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -10535,6 +11030,17 @@
 			(uuid "f14b08e4-87b9-44e1-aa46-cb0aae88b264")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_2.54_T2"
 		(layer "F.Cu")
@@ -10668,6 +11174,17 @@
 			(uuid "f2665bcf-afd9-4708-838e-2b12a8f26016")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step"
+			(offset
+				(xyz -0.48 -5.21 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -10806,6 +11323,17 @@
 			(uuid "01cb76e6-f8c6-417d-9cfb-cf8a9050bd10")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:T_2.54"
 		(layer "F.Cu")
@@ -10922,6 +11450,17 @@
 			(members "590e8537-0c0d-49a8-bdde-3b107194a60d" "90954832-0e48-442d-a172-b7d599dc3b62")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92.step"
+			(offset
+				(xyz -0.39 1.2 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:CP_2.54_T3"
 		(layer "F.Cu")
@@ -11033,6 +11572,17 @@
 			(uuid "096729d5-d394-4253-9524-21b44d7828d6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+			(offset
+				(xyz 0.23 0.64 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -11325,6 +11875,17 @@
 			(uuid "12333467-2717-4446-8eb0-2c854eb34f54")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -11651,6 +12212,17 @@
 			(uuid "a5f39901-7f39-4a4f-ae0c-5bd7f201475f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:D_13.05"
 		(layer "F.Cu")
@@ -11817,6 +12389,17 @@
 			(uuid "312a11cd-26e3-4b22-91b0-05d67292f849")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P12.70mm_Horizontal.step"
+			(offset
+				(xyz 6.35 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:CP_2.54"
 		(layer "F.Cu")
@@ -11926,6 +12509,17 @@
 			(uuid "496d5f5f-6920-4210-80cb-9c03353d1e88")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+			(offset
+				(xyz -0.23 -0.64 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "kibuzzard-6AF00AAC"
 		(layer "F.Cu")
@@ -11941,6 +12535,7 @@
 			(effects
 				(font
 					(size 0.001 0.001)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11952,6 +12547,7 @@
 			(effects
 				(font
 					(size 0.001 0.001)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12374,6 +12970,17 @@
 			(uuid "8c6e9721-a265-4dbb-ad30-5395a172e115")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -12700,6 +13307,17 @@
 			(uuid "e2da676f-1a8f-4b8b-b7d1-11acc461bce5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_11.43"
 		(layer "F.Cu")
@@ -12838,6 +13456,17 @@
 			(uuid "e997da91-dcb6-4212-b2ea-133d49877753")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz -0 5.075 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP20_7.62"
 		(layer "F.Cu")
@@ -13208,6 +13837,17 @@
 			(uuid "95074811-1dbf-4984-b819-395a4b369a2d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-20_W7.62mm.step"
+			(offset
+				(xyz -11.43 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -13308,6 +13948,17 @@
 			(uuid "1b8e381f-0e67-4905-8075-9d0db5be76f5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -13408,6 +14059,17 @@
 			(uuid "a784ba4c-5fe6-4ad7-ab80-1ee49f679044")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -13734,6 +14396,17 @@
 			(uuid "92c04ed9-5cec-49ad-8dc9-6f28bdbe4968")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_13.02"
 		(layer "F.Cu")
@@ -13872,6 +14545,17 @@
 			(uuid "c20e6693-d947-41f3-8a0d-8a087209f675")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -13972,6 +14656,17 @@
 			(uuid "7a8a7973-1f37-46f9-a705-39f847462122")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -14072,6 +14767,17 @@
 			(uuid "f3423599-5ffc-45ce-8c67-c835b73f5f28")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -14172,6 +14878,17 @@
 			(uuid "cda810c3-8ecc-416a-9324-0152b186f876")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -14310,6 +15027,17 @@
 			(uuid "b5d3a06a-5f51-4e39-968b-6ef083aa531e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:D_11.43"
 		(layer "F.Cu")
@@ -14476,6 +15204,17 @@
 			(uuid "f814846c-dc54-4b42-a59e-6d19a11e9fc9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P10.16mm_Horizontal.step"
+			(offset
+				(xyz -0 5.075 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -14802,6 +15541,17 @@
 			(uuid "62872cbf-ad60-4779-a664-71b410bfed42")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -15094,6 +15844,17 @@
 			(uuid "baf861a6-3f76-4d2f-85fc-1e63963ac3b0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_11.91"
 		(layer "F.Cu")
@@ -15232,6 +15993,17 @@
 			(uuid "3beba9c8-267d-4d8a-a657-b615cfed5ff9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -0 6.35 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -15332,6 +16104,17 @@
 			(uuid "e14169ea-20a2-4923-9044-92b540d4c70b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_Array_SIP9"
 		(layer "F.Cu")
@@ -15673,6 +16456,17 @@
 			(uuid "e32efcde-288d-412d-b0c5-4e494bfda07c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.02 2.425 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:D_11.43_T3"
 		(layer "F.Cu")
@@ -15833,6 +16627,17 @@
 			(uuid "10760aa4-6884-4557-8398-f4ea338612e2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 5.085 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -15933,6 +16738,17 @@
 			(uuid "54af2b4b-a3f8-4eec-ae84-aabf096f8e0f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:T_2.54"
 		(layer "F.Cu")
@@ -16049,6 +16865,17 @@
 			(members "3b2458b2-c026-4dbd-b15a-683868c4bf25" "eb13b6a1-eaed-4cd2-a573-3ea867cf9df2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92.step"
+			(offset
+				(xyz -0.39 1.2 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -16341,6 +17168,17 @@
 			(uuid "978f1c72-b73d-4bec-b772-9739fe6d33d8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP20_7.62"
 		(layer "F.Cu")
@@ -16711,6 +17549,17 @@
 			(uuid "6d23159c-1ac6-4bfe-9e7f-048784dcfabe")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-20_W7.62mm.step"
+			(offset
+				(xyz -11.43 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_Array_SIP9"
 		(layer "F.Cu")
@@ -17410,6 +18259,17 @@
 			(uuid "da7edbfe-89fa-4f50-b3b1-918f68fab515")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-28_W15.24mm.step"
+			(offset
+				(xyz -16.51 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -17510,6 +18370,17 @@
 			(uuid "2e191fff-bccc-4f86-80a0-413acc127827")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_9"
 		(layer "F.Cu")
@@ -18271,6 +19142,17 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_KK-254_AE-6410-09A_1x09_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.16 -3.82 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -18409,6 +19291,17 @@
 			(uuid "56c3def5-09c3-480f-9c24-26ad681e32dc")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -18509,6 +19402,17 @@
 			(uuid "52e16931-0073-406f-a2b6-32f60bdc5875")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_11.43_T2"
 		(layer "F.Cu")
@@ -18647,6 +19551,17 @@
 			(uuid "f0eff4b9-6f95-4b6a-9da7-9af2621e5289")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -0 6.35 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -18785,6 +19700,17 @@
 			(uuid "35471187-654d-4c1f-bcc0-5f9d340d9df4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T4"
 		(layer "F.Cu")
@@ -18885,6 +19811,17 @@
 			(uuid "a84774de-31bb-459a-9584-7127c97cafd8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -19211,6 +20148,17 @@
 			(uuid "3f91e039-d977-43f6-a0df-3a0dae574cde")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_12_T2"
 		(layer "F.Cu")
@@ -19498,6 +20446,17 @@
 			(uuid "d3274fa5-d73c-4060-b25d-6a5f36935912")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Dsub.3dshapes/DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset14.56mm_Housed_MountingHolesOffset8.20mm.step"
+			(offset
+				(xyz -7.71 -5.548 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -19598,6 +20557,17 @@
 			(uuid "f1afc2df-1a8b-48af-9031-a9b75ca7ba47")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08_T2"
 		(layer "F.Cu")
@@ -19698,6 +20668,17 @@
 			(uuid "e8ed5ff3-42d8-400c-b05f-a1878c2b9cb6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz 0.03 -2.58 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -19836,6 +20817,17 @@
 			(uuid "0babe657-38cd-4be6-bed1-6c8d777d9b6b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:PinHeader_1x09_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -20129,6 +21121,17 @@
 			(uuid "2c3d9926-3d18-411f-a1f6-37a99b432be2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D3.8mm_W2.6mm_P2.50mm.step"
+			(offset
+				(xyz 1.29 -0.02 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP20_7.62"
 		(layer "F.Cu")
@@ -20499,6 +21502,17 @@
 			(uuid "3f6cf773-37c9-4a18-aaa0-67892742663f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-20_W7.62mm.step"
+			(offset
+				(xyz -11.43 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -20599,6 +21613,17 @@
 			(uuid "401c17c9-954a-4950-808b-7d979eede000")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_12"
 		(layer "F.Cu")
@@ -20886,6 +21911,17 @@
 			(uuid "5d371f56-0402-448b-b5ea-cc487f44eb4d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Dsub.3dshapes/DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset14.56mm_Housed_MountingHolesOffset8.20mm.step"
+			(offset
+				(xyz 7.71 5.538 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:Conn_25"
 		(layer "F.Cu")
@@ -21442,6 +22478,17 @@
 			(uuid "08ef631c-58d9-4516-b781-520c52a08120")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -21542,6 +22589,17 @@
 			(uuid "b7efd4e7-3e40-446c-b1b0-24f929907cf1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -21680,6 +22738,17 @@
 			(uuid "d1802c4d-33a0-4fab-9259-b10486671e31")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_11.43"
 		(layer "F.Cu")
@@ -21818,6 +22887,17 @@
 			(uuid "95381c8c-fc98-4042-9bed-89819ef13471")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz -0 5.075 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:C_5.08"
 		(layer "F.Cu")
@@ -21918,6 +22998,17 @@
 			(uuid "e79524bd-d3f5-4e05-8532-51386696b58f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
+			(offset
+				(xyz -2.58 -0.03 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_13.02"
 		(layer "F.Cu")
@@ -22056,6 +23147,17 @@
 			(uuid "d7ced676-92c3-4931-a899-ae8e6c68f7ab")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -22382,6 +23484,17 @@
 			(uuid "65bb5856-4b61-416a-9451-66abda6768c8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP14_7.62"
 		(layer "F.Cu")
@@ -22674,6 +23787,17 @@
 			(uuid "6138e05b-3d59-4c59-9f70-15e85fbff2c2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz -7.62 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:R_12.7"
 		(layer "F.Cu")
@@ -22812,6 +23936,17 @@
 			(uuid "c1ee59d7-0c71-4c0d-98d6-295f80b97f9e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.step"
+			(offset
+				(xyz -6.35 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP28_15.24"
 		(layer "F.Cu")
@@ -23270,6 +24405,17 @@
 			(uuid "e39a23c8-68bf-45dd-a49c-f4c02b33bb7a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-28_W15.24mm.step"
+			(offset
+				(xyz -16.51 -7.62 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:DIP16_7.62"
 		(layer "F.Cu")
@@ -23596,6 +24742,17 @@
 			(uuid "7f33c583-d6df-41a5-a805-7b8be9213a7f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-16_W7.62mm.step"
+			(offset
+				(xyz -8.89 -3.81 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "CCE_MC-1000:X_Aberto"
 		(layer "B.Cu")

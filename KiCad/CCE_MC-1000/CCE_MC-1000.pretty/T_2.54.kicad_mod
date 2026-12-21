@@ -101,4 +101,15 @@
 		(members "6aabbde3-a5e8-4b0b-aafb-b445547ff760" "dcbd487e-243d-4678-9c05-a7755c61a2e7")
 	)
 	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92.step"
+		(offset
+			(xyz -0.39 1.2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

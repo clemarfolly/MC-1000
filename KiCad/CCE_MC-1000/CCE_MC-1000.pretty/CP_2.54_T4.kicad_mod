@@ -12,4 +12,15 @@
     (fp_circle (center 0.0 -0.91) (end 2.99 -0.91) (stroke (width 0.4) (type solid)) (fill no) (layer F.SilkS) (uuid 6973eba3-7afd-4263-b384-783c7996d180))
     (fp_line (start -0.04 2.63) (end -0.04 3.9) (stroke (width 0.4) (type solid)) (layer F.SilkS) (uuid 27b60426-8049-4d14-99f5-68940219b3b0))
     (fp_line (start -0.67 3.27) (end 0.6 3.27) (stroke (width 0.4) (type solid)) (layer F.SilkS) (uuid 6285816d-4a5a-4ee4-93cd-30eef2ddb39d))
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+		(offset
+			(xyz -0.04 -0.32 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

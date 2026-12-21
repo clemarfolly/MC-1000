@@ -368,4 +368,15 @@
 		(uuid "5ee9ce3e-13d2-4c13-adf0-ecd8e723e01f")
 	)
 	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-28_W15.24mm.step"
+		(offset
+			(xyz -16.51 -7.62 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

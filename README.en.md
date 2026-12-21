@@ -29,7 +29,7 @@ This reproduction was made without physical access to an original board, based o
 
 ### 3D board
 
-3D view of the Revision 1 board, rendered by KiCad.
+3D view of the assembled Revision 1 board, rendered by KiCad with models from its standard library.
 
  <p align="center">
   <img width="600" alt="MC-1000 in 3D, perspective view" src="Imagens/3D/MC-1000_3D_iso.png" />

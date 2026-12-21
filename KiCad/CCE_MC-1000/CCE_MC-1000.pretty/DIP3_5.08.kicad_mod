@@ -33,4 +33,15 @@
     (fp_text user "OUT" (at -1.74 -2.27 180) (layer F.SilkS) (uuid b73d918a-bb8b-4a91-ae50-fa7deb6e4e54)
       (effects (font (size 0.8 0.8)))
     )
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+		(offset
+			(xyz 2.54 -0.43 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
 )
