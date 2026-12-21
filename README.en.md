@@ -27,6 +27,19 @@ This reproduction was made without physical access to an original board, based o
   <img height="300" alt="MC-1000 back" src="https://github.com/user-attachments/assets/a044367a-b8a1-4d64-ba30-879f4e6dd490" hspace="20" />
  </p>
 
+### 3D board
+
+3D view of the Revision 1 board, rendered by KiCad.
+
+ <p align="center">
+  <img width="600" alt="MC-1000 in 3D, perspective view" src="Imagens/3D/MC-1000_3D_iso.png" />
+ </p>
+
+ <p align="center">
+  <img height="300" alt="MC-1000 in 3D, front" src="Imagens/3D/MC-1000_3D_frente.png" hspace="20" />
+  <img height="300" alt="MC-1000 in 3D, back" src="Imagens/3D/MC-1000_3D_verso.png" hspace="20" />
+ </p>
+
 ### Comparison with the original board
 Although I did not have direct access to the original board, I worked to make the recreation as faithful as possible. The phototool does not include the silkscreen layer, so it was based on the photos I found; whatever was not visible was created with the same look.
 

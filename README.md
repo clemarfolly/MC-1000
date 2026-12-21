@@ -27,6 +27,19 @@ A reprodução do projeto foi realizada sem acesso físico à placa original, co
   <img height="300" alt="MC-1000 verso" src="https://github.com/user-attachments/assets/a044367a-b8a1-4d64-ba30-879f4e6dd490" hspace="20" />
  </p>
 
+### Placa em 3D
+
+Visualização 3D da placa da Revisão 1, gerada pelo KiCad.
+
+ <p align="center">
+  <img width="600" alt="MC-1000 em 3D, vista em perspectiva" src="Imagens/3D/MC-1000_3D_iso.png" />
+ </p>
+
+ <p align="center">
+  <img height="300" alt="MC-1000 em 3D, frente" src="Imagens/3D/MC-1000_3D_frente.png" hspace="20" />
+  <img height="300" alt="MC-1000 em 3D, verso" src="Imagens/3D/MC-1000_3D_verso.png" hspace="20" />
+ </p>
+
 ### Comparação com a placa original
 Embora eu não tenha tido acesso direto à placa original, me esforcei para que a recriação fosse a mais fiel possível. O fotolito não possui a camada de silk, essa foi baseada nas fotos que encontrei, o que não estava visível foi criado com a mesma estética.
 
