@@ -2331,7 +2331,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at -7.25 -1.85 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7080,7 +7080,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "390"
 			(at -7.25 -1.85 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9899,7 +9899,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1k"
 			(at 1.85 -7.25 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10413,7 +10413,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at 1.85 -7.25 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12716,7 +12716,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100k"
 			(at 1.9 -2.86 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21558,7 +21558,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at -7.25 -1.85 0)
 			(layer "F.SilkS")
 			(hide yes)

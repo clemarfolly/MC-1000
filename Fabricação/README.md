@@ -49,7 +49,7 @@ Abra o `CCE_MC-1000_Rev1.html` no navegador. É um arquivo único, sem internet,
 
 ### Resumo da lista
 
-**74 grupos / 116 componentes**. Ficaram fora da lista o logotipo gráfico e 13 jumpers de solda da face inferior (veja abaixo).
+**75 grupos / 116 componentes**. Ficaram fora da lista o logotipo gráfico e 13 jumpers de solda da face inferior (veja abaixo).
 
 | Categoria | Qtd. | Observações |
 |---|---|---|
@@ -62,7 +62,7 @@ Abra o `CCE_MC-1000_Rev1.html` no navegador. É um arquivo único, sem internet,
 | Conectores | 9 | Alimentação **9 VDC** (J4), cassete (J1/J2), expansão 2×25 (J3), teclado (J8), joysticks (J6/J7, 12 vias), barra de 9 pinos para o **módulo de vídeo** (J10) |
 | Jumpers de solda abertos | 4 | J15, X5, X13, X14 (opções de configuração, fechar com solda se necessário) |
 
-⚠ **Componentes sem valor definido:** os resistores `R5`, `R9`, `R10`, `R11`, `R24`, `R26` e o diodo `D5` aparecem na BOM com o valor genérico `R` / `D`, como no esquema de origem. Confira o esquema (`CCE_MC-1000_Rev1_Esquema.pdf`) e as fotos da placa original antes de comprar.
+⚠ **Diodo sem valor definido:** o `D5` (diodo do circuito de *reset*, junto de `R26` e `C34`) aparece na BOM com o valor genérico `D`, como no esquema de origem. Um diodo de sinal comum (por exemplo, 1N4148) deve servir; confira o esquema (`CCE_MC-1000_Rev1_Esquema.pdf`) antes de comprar.
 
 ⚠ **Jumpers fora da BOM:** os jumpers de solda `X1`–`X4`, `X6`–`X12`, `X15` e `J14` (face inferior) não aparecem na lista. Os do tipo **fechado** (`X1`, `X2`, `X4`, `X6`–`X9`, `X15`, `J14`) já saem da fábrica **ligados por uma ponte de cobre**: não é preciso fazer nada, e só é preciso cortar a ponte se quiser mudar a configuração. Os abertos (`X3`, `X10`–`X12`) ficam abertos de fábrica.
 

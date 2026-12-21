@@ -51,7 +51,7 @@ Open `CCE_MC-1000_Rev1.html` in a browser. It is a single file that works withou
 
 ### List summary
 
-**74 groups / 116 components**. The graphic logo and 13 bottom-side solder jumpers are left out of the list (see below).
+**75 groups / 116 components**. The graphic logo and 13 bottom-side solder jumpers are left out of the list (see below).
 
 | Category | Qty. | Notes |
 |---|---|---|
@@ -64,7 +64,7 @@ Open `CCE_MC-1000_Rev1.html` in a browser. It is a single file that works withou
 | Connectors | 9 | **9 VDC** power (J4), cassette (J1/J2), 2×25 expansion (J3), keyboard (J8), joysticks (J6/J7, 12-way), 9-pin header for the **video module** (J10) |
 | Open solder jumpers | 4 | J15, X5, X13, X14 (configuration options, close with solder if needed) |
 
-⚠ **Parts without a defined value:** resistors `R5`, `R9`, `R10`, `R11`, `R24`, `R26` and diode `D5` appear in the BOM with the generic value `R` / `D`, as in the source schematic. Check the schematic (`CCE_MC-1000_Rev1_Esquema.pdf`) and the photos of the original board before buying.
+⚠ **Diode without a defined value:** `D5` (the *reset* circuit diode, next to `R26` and `C34`) appears in the BOM with the generic value `D`, as in the source schematic. A common signal diode (for example, 1N4148) should do; check the schematic (`CCE_MC-1000_Rev1_Esquema.pdf`) before buying.
 
 ⚠ **Jumpers left out of the BOM:** the bottom-side solder jumpers `X1`–`X4`, `X6`–`X12`, `X15` and `J14` are not in the list. The **closed** ones (`X1`, `X2`, `X4`, `X6`–`X9`, `X15`, `J14`) leave the factory **already bridged with copper**: there is nothing to do, and you only need to cut the bridge to change the configuration. The open ones (`X3`, `X10`–`X12`) leave the factory open.
 

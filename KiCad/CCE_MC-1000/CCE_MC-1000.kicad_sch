@@ -50317,7 +50317,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100k"
 			(at 182.88 93.9799 0)
 			(effects
 				(font
@@ -55102,7 +55102,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at 190.5 93.9799 0)
 			(effects
 				(font
@@ -56082,7 +56082,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1k"
 			(at 505.46 43.1801 0)
 			(effects
 				(font
@@ -61113,7 +61113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at 198.12 93.9799 0)
 			(effects
 				(font
@@ -62250,7 +62250,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "390"
 			(at 236.22 207.0099 0)
 			(effects
 				(font
@@ -68548,7 +68548,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4,7k"
 			(at 205.74 93.9799 0)
 			(effects
 				(font
