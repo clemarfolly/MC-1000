@@ -14,6 +14,8 @@ It is only the **manufacturing** package: the input files to send to the PCB man
 
 The files are **self-contained** (they work offline) and were generated with KiCad 9.0.8 / iBOM v2.12.0 from the project at revision 1 (2026-11-08). The board DRC reports no errors and no unconnected items.
 
+The same files (plus the boardview) are attached to the **[Revision 1 release](https://github.com/clemarfolly/MC-1000/releases/tag/rev1)** on GitHub.
+
 ---
 
 ## 1. What is inside the ZIP
