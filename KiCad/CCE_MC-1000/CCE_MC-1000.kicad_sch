@@ -61470,7 +61470,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148"
 			(at 175.26 93.98 90)
 			(effects
 				(font

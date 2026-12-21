@@ -14326,7 +14326,7 @@
 				)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148"
 			(at 2.22 -2.86 0)
 			(layer "F.SilkS")
 			(hide yes)

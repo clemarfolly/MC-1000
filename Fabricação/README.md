@@ -57,12 +57,10 @@ Abra o `CCE_MC-1000_Rev1.html` no navegador. É um arquivo único, sem internet,
 | Regulador | 1 | **L7805** (U1) |
 | Resistores | 26 | + 2 redes resistivas **4K7** SIP-9 (RN1, RN2) |
 | Capacitores | 37 | 25 × 100 nF e demais valores conforme a lista; eletrolíticos de 4,7 µF a **1000 µF** |
-| Diodos | 5 | **1N5819** (D2), 2 × **1N4148** (D3/D4), zener **5,6 V** (D1), D5 genérico |
+| Diodos | 5 | **1N5819** (D2), 3 × **1N4148** (D3/D4/D5), zener **5,6 V** (D1) |
 | Transistores | 2 | 2 × **BC548C** |
 | Conectores | 9 | Alimentação **9 VDC** (J4), cassete (J1/J2), expansão 2×25 (J3), teclado (J8), joysticks (J6/J7, 12 vias), barra de 9 pinos para o **módulo de vídeo** (J10) |
 | Jumpers de solda abertos | 4 | J15, X5, X13, X14 (opções de configuração, fechar com solda se necessário) |
-
-⚠ **Diodo sem valor definido:** o `D5` (diodo do circuito de *reset*, junto de `R26` e `C34`) aparece na BOM com o valor genérico `D`, como no esquema de origem. Um diodo de sinal comum (por exemplo, 1N4148) deve servir; confira o esquema (`CCE_MC-1000_Rev1_Esquema.pdf`) antes de comprar.
 
 ⚠ **Jumpers fora da BOM:** os jumpers de solda `X1`–`X4`, `X6`–`X12`, `X15` e `J14` (face inferior) não aparecem na lista. Os do tipo **fechado** (`X1`, `X2`, `X4`, `X6`–`X9`, `X15`, `J14`) já saem da fábrica **ligados por uma ponte de cobre**: não é preciso fazer nada, e só é preciso cortar a ponte se quiser mudar a configuração. Os abertos (`X3`, `X10`–`X12`) ficam abertos de fábrica.
 

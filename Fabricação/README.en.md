@@ -59,12 +59,10 @@ Open `CCE_MC-1000_Rev1.html` in a browser. It is a single file that works withou
 | Regulator | 1 | **L7805** (U1) |
 | Resistors | 26 | + 2 × **4K7** SIP-9 resistor networks (RN1, RN2) |
 | Capacitors | 37 | 25 × 100 nF and the other values as listed; electrolytics from 4.7 µF to **1000 µF** |
-| Diodes | 5 | **1N5819** (D2), 2 × **1N4148** (D3/D4), **5.6 V** zener (D1), generic D5 |
+| Diodes | 5 | **1N5819** (D2), 3 × **1N4148** (D3/D4/D5), **5.6 V** zener (D1) |
 | Transistors | 2 | 2 × **BC548C** |
 | Connectors | 9 | **9 VDC** power (J4), cassette (J1/J2), 2×25 expansion (J3), keyboard (J8), joysticks (J6/J7, 12-way), 9-pin header for the **video module** (J10) |
 | Open solder jumpers | 4 | J15, X5, X13, X14 (configuration options, close with solder if needed) |
-
-⚠ **Diode without a defined value:** `D5` (the *reset* circuit diode, next to `R26` and `C34`) appears in the BOM with the generic value `D`, as in the source schematic. A common signal diode (for example, 1N4148) should do; check the schematic (`CCE_MC-1000_Rev1_Esquema.pdf`) before buying.
 
 ⚠ **Jumpers left out of the BOM:** the bottom-side solder jumpers `X1`–`X4`, `X6`–`X12`, `X15` and `J14` are not in the list. The **closed** ones (`X1`, `X2`, `X4`, `X6`–`X9`, `X15`, `J14`) leave the factory **already bridged with copper**: there is nothing to do, and you only need to cut the bridge to change the configuration. The open ones (`X3`, `X10`–`X12`) leave the factory open.
 
