@@ -38,6 +38,8 @@ Embora eu não tenha tido acesso direto à placa original, me esforcei para que 
 
  Na seção de releases desta página, você encontrará todos os arquivos necessários para a fabricação da placa: o gerber em formato zip, o esquema em PDF e a lista interativa de materiais em HTML. Basta enviar o arquivo zip para a sua fabricante de PCB de preferência.
 
+ **Versão atual: [Revisão 1](https://github.com/clemarfolly/MC-1000/releases/tag/rev1)**. Os mesmos arquivos também estão na pasta [`Fabricação`](Fabrica%C3%A7%C3%A3o), com o passo a passo de montagem, e o boardview (para o OpenBoardView) está na pasta [`boardview`](boardview).
+
  ## Créditos
 
 ### Recriação da Placa: 
